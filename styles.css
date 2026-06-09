@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+.container {
+    max-width: 420px;
+    margin: auto;
+}
+
+form {
+    max-width: 300px;
+    margin: auto;
+}
+
+label,
+select,
+input[type="number"],
+input[type="submit"],
+button.submit {
+    display: block;
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 16px;
+    font-size: 1rem;
+}
+
+input[type="submit"],
+button.submit {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+button.submit:hover {
+    background-color: #45a049;
+}
+
+/* Ergebnis‑Seite beibehalten */
+.result {
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.horoscope-box {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.error {
+    color: #c00;
+}
